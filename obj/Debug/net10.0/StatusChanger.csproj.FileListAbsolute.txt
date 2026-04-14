@@ -1,0 +1,14 @@
+D:\Users\Gribboro_Vik\source\repos\StatusChanger\obj\Debug\net10.0\StatusChanger.GeneratedMSBuildEditorConfig.editorconfig
+D:\Users\Gribboro_Vik\source\repos\StatusChanger\obj\Debug\net10.0\StatusChanger.AssemblyInfoInputs.cache
+D:\Users\Gribboro_Vik\source\repos\StatusChanger\obj\Debug\net10.0\StatusChanger.AssemblyInfo.cs
+D:\Users\Gribboro_Vik\source\repos\StatusChanger\obj\Debug\net10.0\StatusChanger.csproj.CoreCompileInputs.cache
+D:\Users\Gribboro_Vik\source\repos\StatusChanger\bin\Debug\net10.0\StatusChanger.exe
+D:\Users\Gribboro_Vik\source\repos\StatusChanger\bin\Debug\net10.0\StatusChanger.deps.json
+D:\Users\Gribboro_Vik\source\repos\StatusChanger\bin\Debug\net10.0\StatusChanger.runtimeconfig.json
+D:\Users\Gribboro_Vik\source\repos\StatusChanger\bin\Debug\net10.0\StatusChanger.dll
+D:\Users\Gribboro_Vik\source\repos\StatusChanger\bin\Debug\net10.0\StatusChanger.pdb
+D:\Users\Gribboro_Vik\source\repos\StatusChanger\obj\Debug\net10.0\StatusChanger.dll
+D:\Users\Gribboro_Vik\source\repos\StatusChanger\obj\Debug\net10.0\refint\StatusChanger.dll
+D:\Users\Gribboro_Vik\source\repos\StatusChanger\obj\Debug\net10.0\StatusChanger.pdb
+D:\Users\Gribboro_Vik\source\repos\StatusChanger\obj\Debug\net10.0\StatusChanger.genruntimeconfig.cache
+D:\Users\Gribboro_Vik\source\repos\StatusChanger\obj\Debug\net10.0\ref\StatusChanger.dll
